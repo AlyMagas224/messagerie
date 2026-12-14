@@ -15,8 +15,8 @@ enregistrées dans **Supabase**.
 
 ### Fonctionnalités principales
 
-| Fonctionnalité | Réalisation |
-|---|---|
+ Fonctionnalité | Réalisation |
+
 | Inscription / connexion | Courriel et mot de passe, pseudo unique, couleur d'avatar |
 | Liste de contacts | Ajout par pseudo, suppression, statut en ligne |
 | Liste des salons | Conversations privées et salons de groupe, triés par activité, avec compteur de non-lus |
