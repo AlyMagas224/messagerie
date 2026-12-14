@@ -4,8 +4,8 @@
 > Projet Fil-Rouge — **8WEB101 Conception et programmation de sites Web** — UQAC  
 > Équipe : **Aly Magassouba** · **Mamadou Saliou Conde**
 
- **Site en ligne :** https://alymagas224.github.io/messagerie/
-
+ **Site en ligne :** https://alymagas224.github.io/messagerie
+ Le lien sur tous les navigateurs : Monbabil.com
 Babil est une messagerie instantanée Web qui permet d'échanger des messages texte et des images
 en temps réel, en conversation privée ou dans des salons de groupe. Le site est réalisé en HTML,
 CSS et JavaScript, hébergé sur **GitHub Pages**, et ses données (comptes, salons, messages) sont
